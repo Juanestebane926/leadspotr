@@ -162,7 +162,7 @@ uv run python -m src.cli_free analyze data/search_20260101_120000.json
 | `gemini-3.0-flash-preview` | Latest model, very fast | Fast |
 | `gemini-2.0-flash` | Stable and fast | Fast |
 | `gemini-2.0-flash-lite` | Lighter version | Very Fast |
-| `gemini-1.5-pro` | More capable but slower | Slow |
+
 
 ### OpenAI GPT (Paid)
 
